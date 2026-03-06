@@ -1,0 +1,8 @@
+{
+  "name": "bibliotheque",
+  "realName": "Bibliothèque",
+  "version": "1.9.7",
+  "update": "0.0",
+  "delete": true,
+  "dataDirectory": "site/data/bibliotheque/"
+}
